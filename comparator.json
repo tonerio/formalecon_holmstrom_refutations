@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "HolmstromRefutations.L04.L04_C12_false",
+    "HolmstromRefutations.R1.R1_false",
+    "HolmstromRefutations.H79.R3_conc_false",
+    "HolmstromRefutations.P3.P3_false",
+    "HolmstromRefutations.P3.R4_P_conc_false"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

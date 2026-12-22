@@ -1,0 +1,120 @@
+version: "v0.4"
+project:
+  name: "Five counterexamples to formalized preference and information claims"
+  description: >-
+    We prove the negations of five specific statements in a fixed Formal Economics
+    revision. In a two-good orthant, cubing a utility with a corner preserves the
+    preference but flattens the directional gradient; at the corner no linear price
+    describes improvement. In a nonseparable agency model with bounded output,
+    a participating contract can lose the maximizing action at an excluded endpoint.
+    In a three-signal example a full rule improves on the baseline but no binary
+    cut does. Finally a conditionally action-independent lottery is valuable in
+    each of two separable models: its certainty equivalent preserves the entire
+    agent objective but not integrability for the principal. In these two cases the
+    compared statements negate the encoded equivalence between value and
+    informativeness; the proofs show which direction fails (value without
+    informativeness). These are statements about the encoded assumptions, not every
+    reading of the original texts.
+  authors: [tonerio]
+  responsible_maintainers: [tonerio]
+  license: Apache-2.0
+
+classification:
+  arxiv: [econ.TH]
+  msc2020: [91B16, 91B43, 91B44]
+
+sources:
+  - title: "Formal Economics: Lean library and status ledger"
+    authors: ["Formal Economics contributors"]
+    id: "https://github.com/formal-economics/formal-economics/tree/0747db1a64949b3b1d744fa76eb46898fca7d518"
+    type: other
+    location: "ledger/STATUS.md, rows L04-C12, H79-R1, H79-R3-conc, H79-P3 and H79-R4-P-conc"
+    relationship: adapts
+    note: >-
+      The five challenges negate the formalized propositions with type universes
+      instantiated at zero. We extract the relevant definitions and a small number
+      of supporting lemmas under Apache-2.0. No admitted theorem is imported.
+    license: Apache-2.0
+    author_endorsement: not-contacted
+  - title: "Lecture Notes in Microeconomic Theory: The Economic Agent"
+    authors: ["Ariel Rubinstein"]
+    type: book
+    location: "Lecture 4, as interpreted by the L04-C12 entry"
+    relationship: background
+    note: "Only the pinned formal statement is tested."
+    license: unknown
+    author_endorsement: not-contacted
+  - title: "Moral Hazard and Observability"
+    authors: ["Bengt Holmström"]
+    id: "https://doi.org/10.2307/3003320"
+    type: paper
+    location: "Section 5, Proposition 3 and Remarks 1, 3 and 4"
+    relationship: background
+    note: "The type signatures and integrations are those of the Lean library."
+    license: unknown
+    author_endorsement: not-contacted
+
+related_formalizations:
+  - id: "https://github.com/formal-economics/formal-economics/blob/0747db1a64949b3b1d744fa76eb46898fca7d518/ledger/STATUS.md"
+    relationship: builds-on
+    note: "Definitions and the exact five statements, not assumptions of their truth."
+  - id: "https://github.com/tonerio/formalecon_holmstrom_refutations/tree/bc93a75af93e04bc6d9739202e1db3ec2f1ec2ad"
+    relationship: builds-on
+    note: >-
+      Companion source release on Lean 4.31.0, including source-level comparison
+      against the original theorem types, two certainty-equivalent residuals
+      and sufficient repairs. This submission ports the five principal negations
+      to a separate Lean 4.36.0 project.
+
+status:
+  scope: >-
+    All five solution targets are proved. The residual lemmas and positive
+    repairs are outside this comparison. No claim is made about the finite-support
+    variant of Proposition 3. Placeholders in the independent challenge are excluded.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  main_results:
+    - declaration: HolmstromRefutations.L04.L04_C12_false
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: HolmstromRefutations.R1.R1_false
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: HolmstromRefutations.H79.R3_conc_false
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: HolmstromRefutations.P3.P3_false
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: HolmstromRefutations.P3.R4_P_conc_false
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI GPT", "Anthropic Claude"]
+      tool_setup: >-
+        Lean 4.36.0 and Mathlib with lake, leanchecker, and Comparator.
+  notes: >-
+    Developed under the author's direction using AI-assisted proof search, Lean 4
+    formalization, and documentation workflows, with every theorem and certificate
+    checked independently by the Lean 4 kernel, leanchecker, and Comparator.
+
+review:
+  status: self-assessed
+  notes: >-
+    Verified mechanically via lake build (-DwarningAsError=true), axiom audit,
+    leanchecker, and multi-kernel Comparator alongside author inspection of the
+    specification in Challenge.lean; not externally peer-reviewed. Upstream formal-economics maintainers have not reviewed this standalone Lean 4.36.0 port.

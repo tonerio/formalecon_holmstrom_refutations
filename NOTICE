@@ -1,0 +1,12 @@
+Formal Economics: five counterexamples, Lean 4.36.0 edition
+
+The definitions and four supporting lemmas in this project are adapted from
+https://github.com/formal-economics/formal-economics at
+0747db1a64949b3b1d744fa76eb46898fca7d518 (Apache-2.0).
+The relevant source files are listed in README.md. The original modules are
+reduced to the vocabulary used in the five statements, their comments and
+other declarations omitted, and the retained definitions grouped together.
+Challenge.lean and EconProof/Definitions.lean share that vocabulary. The
+declarations being refuted are not imported. The counterexamples are ported
+from the companion 4.31.0 source release. The release and this submission
+tree are separate snapshots, not separate claims of discovery.

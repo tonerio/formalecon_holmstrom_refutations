@@ -1,0 +1,21 @@
+Formal Economics: counterexamples and repairs
+Released under the Apache License, Version 2.0.
+
+The mathematical reference material is derived from Formal Economics:
+https://github.com/formal-economics/formal-economics
+commit 0747db1a64949b3b1d744fa76eb46898fca7d518, Apache License 2.0.
+The ledger snapshot, toolchain pin, package manifest and 32 source modules
+are unchanged. Seven modules are modified: Differentiability, DichotomousContract,
+NonseparableValueOfInformation, CertaintyEquivalentRule,
+AdditionalSignalCertaintyEquivalent, ValueOfInformation and
+ValueOfAdditionalSignal. Each retains an initial segment, omits open proofs
+and subsequent text, and records selected signatures at universe zero as
+definitions of Prop with suffix _asProp. None is an inhabitant of the
+proposition. The changes are marked in those files. See reference.lock.json
+for the original and distributed hashes.
+
+The 15 counterexample and repair modules, the supplementary modules
+LotteryConstruction and WedgeConstruction, and the source auditor are distributed
+as source. No upstream proof term for an open statement is used. In the
+original-source reproduction the upstream theorem types, not their proofs,
+are examined. See CONSTRUCTIONS.md and README.md for scope and instructions.

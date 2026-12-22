@@ -1,0 +1,225 @@
+{
+  "files": {
+    "Atoms.lean": "33e42e1fbe4a747021039d981f8b9dc415138552869be9240bd6fa09bbe98d15",
+    "Barrier.lean": "334c34d2f15a52ae5f20a030d70d37040303c4373a3a195f6d30581f06a4b78e",
+    "Dichotomy.lean": "bccf505f243b35efbe0b496758b3871f11cb9b9294b382ea9b6a86b290427032",
+    "Escape.lean": "86a20d2ffbc8ec7813c45ae9b9863dc156acf098df202265e6aa5e7d3dcf4505",
+    "Heavy.lean": "581ab5cacb0893eb750b2460c924ff5e94723905952ecf98e8279301519ea62f",
+    "Law.lean": "599bbd7ac9d911d09fa356c551aac0a182e51871a236d744e77153009da09528",
+    "Light.lean": "0672b1440d84bc254963c805b8a2b3d92445d1ce753c61524610c3fd94136b64",
+    "LotteryConstruction.lean": "15d646a000b6b690cd00dd7fcae32d67c5d821e391f32d8a1e2f3df33ac1adcf",
+    "Noise.lean": "3ee36c2a8cfcde3b8498d22191dfc2909b924d63ad3e4938a4c3de79d9d0130a",
+    "Probes.lean": "6ec2c8ef25882a8199d7c266a3ee104f64a4014cf84ba9a0bdf8c8fab67f2567",
+    "Prop3.lean": "e1b5f0785f875a2772342abd4ebd87995055505bd212883ed3c0d595911d2c8b",
+    "Regular.lean": "006fd6c4aa3c7713d0e1e1341c9814993660197646f6da27477c97d69bfdb198",
+    "Repair.lean": "6a0c89498bc4a008bf5917b41f55e18c301ff2bba2f524dfaa4f5313781bd6a3",
+    "Residues.lean": "3488a004435f7c99a7860a3086a52dd9fe4f5ecec808fdfc0f55f9360e940fac",
+    "SealAudit.lean": "a398790d44ef29840115688b2706ae351f6f63b3b79c5a29d34d0d5b8e6edaf7",
+    "Tail.lean": "3e9deecb5e82b8e0103913dc717fe503b05cc55663ab0559c09ef8c6c2b90edd",
+    "Wedge.lean": "6150c83a00059abe44472eca5c9a2175def2b9c2a0b372c4d070d4c3ae577a8f",
+    "WedgeConstruction.lean": "d37e6bc6bbc2f69a2f29f3c54316dceb58dcbf6015e36b9b3139498153aaf685",
+    "reference/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "reference/lake-manifest.json": "30a42a559fdec2c1e1f1baec883a46b1a4266b950f38624f0cf438ebafa60a6b",
+    "reference/lean-toolchain": "efac0b94923b2d8b6840cd35be9177ad0fc5ab2332f4f4311c98712cee92fdee",
+    "reference/ledger/STATUS.md": "19b626109505f27ad7cfe9339ad41c68c0215524a23123df383b79ae6648a57b"
+  },
+  "format": 1,
+  "reference": {
+    "Papers.Holmstrom1979.AdditionalSignalCertaintyEquivalent": {
+      "original": "27905301eda9f9d0af301269ce9a272af771dcb39028274356f83126aa7a4aa8",
+      "path": "papers/lean/Papers/Holmstrom1979/AdditionalSignalCertaintyEquivalent.lean",
+      "slice": "2852f7939effa252b5ff0a517b74ffa8f08a5765129e6ed45ac656ee1b92e3bc"
+    },
+    "Papers.Holmstrom1979.AdditionalSignalDominance": {
+      "original": "b09b379a9977067ae1d57e78cc4eeb86c79991bf930ef604b3271a64e253ade5",
+      "path": "papers/lean/Papers/Holmstrom1979/AdditionalSignalDominance.lean",
+      "slice": "b09b379a9977067ae1d57e78cc4eeb86c79991bf930ef604b3271a64e253ade5"
+    },
+    "Papers.Holmstrom1979.AdditionalSignalModel": {
+      "original": "6ab88cc34ff9cfca4c5e682a3c0adc7aa07643e845cfe29fa18ef027b815ea1a",
+      "path": "papers/lean/Papers/Holmstrom1979/AdditionalSignalModel.lean",
+      "slice": "6ab88cc34ff9cfca4c5e682a3c0adc7aa07643e845cfe29fa18ef027b815ea1a"
+    },
+    "Papers.Holmstrom1979.AdditionalSignalPerturbation": {
+      "original": "2da97e04a9a9004bcbe7463c99148811dc0d66561b84d2a401082a6857b0ff88",
+      "path": "papers/lean/Papers/Holmstrom1979/AdditionalSignalPerturbation.lean",
+      "slice": "2da97e04a9a9004bcbe7463c99148811dc0d66561b84d2a401082a6857b0ff88"
+    },
+    "Papers.Holmstrom1979.CertaintyEquivalentRule": {
+      "original": "0482d80a0a9c157a3ba600b75f4b59f0fe24cad3b08251997dd7da21ea265dcb",
+      "path": "papers/lean/Papers/Holmstrom1979/CertaintyEquivalentRule.lean",
+      "slice": "caec6b9dd95607e7e61b46287643b0d444e2976aa9e7bf62253a4d707028fca9"
+    },
+    "Papers.Holmstrom1979.DichotomousContract": {
+      "original": "19b32cf74efba78076b5a62b267a2de3f1db035d02541831525b365bb4c21ea8",
+      "path": "papers/lean/Papers/Holmstrom1979/DichotomousContract.lean",
+      "slice": "1bb35444064c4eee033f5f9aa9e0bac9b251a77fe60fef7e82b70a0e0d2b6a5f"
+    },
+    "Papers.Holmstrom1979.DominatingSharingRule": {
+      "original": "9b2f58e3f596978f56e114c4d1fe79406ff4d3143a95ab9b8225a310d4f8fe86",
+      "path": "papers/lean/Papers/Holmstrom1979/DominatingSharingRule.lean",
+      "slice": "9b2f58e3f596978f56e114c4d1fe79406ff4d3143a95ab9b8225a310d4f8fe86"
+    },
+    "Papers.Holmstrom1979.FiniteSignalModel": {
+      "original": "d1d686d6c894b35d41fe13b7abc635ec733df0e26a21b313520cc23f67b458bb",
+      "path": "papers/lean/Papers/Holmstrom1979/FiniteSignalModel.lean",
+      "slice": "d1d686d6c894b35d41fe13b7abc635ec733df0e26a21b313520cc23f67b458bb"
+    },
+    "Papers.Holmstrom1979.FinitelyCarriedMeasure": {
+      "original": "fae49bef9e622da07f028fc9066210b71b3ecd0e4325522c28240c8290bb1c32",
+      "path": "papers/lean/Papers/Holmstrom1979/FinitelyCarriedMeasure.lean",
+      "slice": "fae49bef9e622da07f028fc9066210b71b3ecd0e4325522c28240c8290bb1c32"
+    },
+    "Papers.Holmstrom1979.GeneralSignalModel": {
+      "original": "5dd5f71164bcf417c11841cad7ec33f68f9871ece11e5b44e99606b415542821",
+      "path": "papers/lean/Papers/Holmstrom1979/GeneralSignalModel.lean",
+      "slice": "5dd5f71164bcf417c11841cad7ec33f68f9871ece11e5b44e99606b415542821"
+    },
+    "Papers.Holmstrom1979.InformativeSignalDominance": {
+      "original": "c22086595e50dfb8afa91efd6918da9742f7b28bd5dc7163fa5c93d12148dc69",
+      "path": "papers/lean/Papers/Holmstrom1979/InformativeSignalDominance.lean",
+      "slice": "c22086595e50dfb8afa91efd6918da9742f7b28bd5dc7163fa5c93d12148dc69"
+    },
+    "Papers.Holmstrom1979.Informativeness": {
+      "original": "b3c3593f61b82fd7adb2034b657eeecfd4b6ba4f6958ef5037aa3620ef04da9f",
+      "path": "papers/lean/Papers/Holmstrom1979/Informativeness.lean",
+      "slice": "b3c3593f61b82fd7adb2034b657eeecfd4b6ba4f6958ef5037aa3620ef04da9f"
+    },
+    "Papers.Holmstrom1979.NonseparableBestResponse": {
+      "original": "541ed67c26c5713183b5af913f5ed15bf562de37cd08bef9e753b7e22d8697ae",
+      "path": "papers/lean/Papers/Holmstrom1979/NonseparableBestResponse.lean",
+      "slice": "541ed67c26c5713183b5af913f5ed15bf562de37cd08bef9e753b7e22d8697ae"
+    },
+    "Papers.Holmstrom1979.NonseparableBoundedRegime": {
+      "original": "60db7259202e7ae55315b20ff3f985c9a4db4aea89c7fd33215df7bfef863e51",
+      "path": "papers/lean/Papers/Holmstrom1979/NonseparableBoundedRegime.lean",
+      "slice": "60db7259202e7ae55315b20ff3f985c9a4db4aea89c7fd33215df7bfef863e51"
+    },
+    "Papers.Holmstrom1979.NonseparableDomination": {
+      "original": "2094e01053da26b3415e891270af7e935f43b5a80c7866ed0db768ef34a461c1",
+      "path": "papers/lean/Papers/Holmstrom1979/NonseparableDomination.lean",
+      "slice": "2094e01053da26b3415e891270af7e935f43b5a80c7866ed0db768ef34a461c1"
+    },
+    "Papers.Holmstrom1979.NonseparableGoodSets": {
+      "original": "fe83e41a6e54899be1ee57a21ce8d4ae1e767cd23f0112725b1222049abc4c78",
+      "path": "papers/lean/Papers/Holmstrom1979/NonseparableGoodSets.lean",
+      "slice": "fe83e41a6e54899be1ee57a21ce8d4ae1e767cd23f0112725b1222049abc4c78"
+    },
+    "Papers.Holmstrom1979.NonseparablePerturbation": {
+      "original": "89a9e8a65442e8116b42e32635ab0b867e4a7089a4c607ac3cb91efb0428d8e2",
+      "path": "papers/lean/Papers/Holmstrom1979/NonseparablePerturbation.lean",
+      "slice": "89a9e8a65442e8116b42e32635ab0b867e4a7089a4c607ac3cb91efb0428d8e2"
+    },
+    "Papers.Holmstrom1979.NonseparableSignalModel": {
+      "original": "bd687ee115fb53765e10cbb4612565bf38cf6fae624780497a870b44d9e3d8fa",
+      "path": "papers/lean/Papers/Holmstrom1979/NonseparableSignalModel.lean",
+      "slice": "bd687ee115fb53765e10cbb4612565bf38cf6fae624780497a870b44d9e3d8fa"
+    },
+    "Papers.Holmstrom1979.NonseparableTrichotomy": {
+      "original": "e3a40178a341b33a554e90c467579fd8fe4a65cab97a2e3f3fca44546d5769d8",
+      "path": "papers/lean/Papers/Holmstrom1979/NonseparableTrichotomy.lean",
+      "slice": "e3a40178a341b33a554e90c467579fd8fe4a65cab97a2e3f3fca44546d5769d8"
+    },
+    "Papers.Holmstrom1979.NonseparableValueOfInformation": {
+      "original": "45e689851097c37f626332c5d83e4374db572e915ec8e8e15709738cbd8d1c6f",
+      "path": "papers/lean/Papers/Holmstrom1979/NonseparableValueOfInformation.lean",
+      "slice": "65e67149195a51c89ae82256961400055b3e81d1e5545c9bbccbb3bcb88a3557"
+    },
+    "Papers.Holmstrom1979.ReferenceMeasure": {
+      "original": "0e47dbbff17213ad55405a529c713511d55adf9dbb85980d8b17917593b38ba6",
+      "path": "papers/lean/Papers/Holmstrom1979/ReferenceMeasure.lean",
+      "slice": "0e47dbbff17213ad55405a529c713511d55adf9dbb85980d8b17917593b38ba6"
+    },
+    "Papers.Holmstrom1979.SharingRulePerturbation": {
+      "original": "a142bed642c06af5411f1fdcf1ca87405b871ca96c4aaa34341d6dae260999b9",
+      "path": "papers/lean/Papers/Holmstrom1979/SharingRulePerturbation.lean",
+      "slice": "a142bed642c06af5411f1fdcf1ca87405b871ca96c4aaa34341d6dae260999b9"
+    },
+    "Papers.Holmstrom1979.SignalModel": {
+      "original": "646759a419e1f7808e6e7a70251651397366b40187376122b82e85f192e1072d",
+      "path": "papers/lean/Papers/Holmstrom1979/SignalModel.lean",
+      "slice": "646759a419e1f7808e6e7a70251651397366b40187376122b82e85f192e1072d"
+    },
+    "Papers.Holmstrom1979.ValueOfAdditionalSignal": {
+      "original": "b78bc23e58779ef1c1ca2f0f1fdeb415746d82af601ff1f5e908781950971fa5",
+      "path": "papers/lean/Papers/Holmstrom1979/ValueOfAdditionalSignal.lean",
+      "slice": "824e1f5589ad2313a70ad2196027a61cf8b879aecbb7d20121b316fb16f74fc3"
+    },
+    "Papers.Holmstrom1979.ValueOfInformation": {
+      "original": "da78f78c7d0db84958247c09a57d47a892a8b263960f4de4a8dc44567b2b0736",
+      "path": "papers/lean/Papers/Holmstrom1979/ValueOfInformation.lean",
+      "slice": "59f9cdca6d9e5130da4b3112e64f93d1e35219b1b87f45872ef8d806a5e69413"
+    },
+    "Papers.Holmstrom1979.ValueOfInformationNecessity": {
+      "original": "01c34e83de940344a1527e037d08fa48c73fe1b7051a78e4a9d0e13644795c41",
+      "path": "papers/lean/Papers/Holmstrom1979/ValueOfInformationNecessity.lean",
+      "slice": "01c34e83de940344a1527e037d08fa48c73fe1b7051a78e4a9d0e13644795c41"
+    },
+    "Papers.Holmstrom1979.ValueOfInformationSufficiency": {
+      "original": "13d86a38a1264e08fbbb48a4f0f41e9e8c0b16fd8e5eedb7b10fb9b5bcd34045",
+      "path": "papers/lean/Papers/Holmstrom1979/ValueOfInformationSufficiency.lean",
+      "slice": "13d86a38a1264e08fbbb48a4f0f41e9e8c0b16fd8e5eedb7b10fb9b5bcd34045"
+    },
+    "Rubinstein.Basic": {
+      "original": "4bb8fdfb259a8a58e38296d3566eb3f755b6ee6336717b497c621525d4c3a91c",
+      "path": "book/lean/Rubinstein/Basic.lean",
+      "slice": "4bb8fdfb259a8a58e38296d3566eb3f755b6ee6336717b497c621525d4c3a91c"
+    },
+    "Rubinstein.Lecture01.Indifference": {
+      "original": "cf6f692ba8afdc08953e1bf5a1adc2ed097fee20ad12af80badc83f00d6711ba",
+      "path": "book/lean/Rubinstein/Lecture01/Indifference.lean",
+      "slice": "cf6f692ba8afdc08953e1bf5a1adc2ed097fee20ad12af80badc83f00d6711ba"
+    },
+    "Rubinstein.Lecture01.OrderExtension": {
+      "original": "0e7a78621eb1b317d4f119e5a01f28231122746fc9ed28dc06eebf68bd9bd215",
+      "path": "book/lean/Rubinstein/Lecture01/OrderExtension.lean",
+      "slice": "0e7a78621eb1b317d4f119e5a01f28231122746fc9ed28dc06eebf68bd9bd215"
+    },
+    "Rubinstein.Lecture01.Preferences": {
+      "original": "1afa0a0eb424f3bbe90be4c8cd94bab21390387f0535b83577a0802ce919f009",
+      "path": "book/lean/Rubinstein/Lecture01/Preferences.lean",
+      "slice": "1afa0a0eb424f3bbe90be4c8cd94bab21390387f0535b83577a0802ce919f009"
+    },
+    "Rubinstein.Lecture02.Utility": {
+      "original": "0de8674591c16258dafa165a829e4d50a7d95fa2c0ff3b447e36adecb2d08fee",
+      "path": "book/lean/Rubinstein/Lecture02/Utility.lean",
+      "slice": "0de8674591c16258dafa165a829e4d50a7d95fa2c0ff3b447e36adecb2d08fee"
+    },
+    "Rubinstein.Lecture03.Choice": {
+      "original": "59da8b4aadb1269fef805140455f81278eb4a759b3c063df9ee7b8f3ae587c3b",
+      "path": "book/lean/Rubinstein/Lecture03/Choice.lean",
+      "slice": "59da8b4aadb1269fef805140455f81278eb4a759b3c063df9ee7b8f3ae587c3b"
+    },
+    "Rubinstein.Lecture03.Satisficing": {
+      "original": "36c736d04b05740b671f99118f10783e17e66c5114cad8df24bfb881d6ff5c5b",
+      "path": "book/lean/Rubinstein/Lecture03/Satisficing.lean",
+      "slice": "36c736d04b05740b671f99118f10783e17e66c5114cad8df24bfb881d6ff5c5b"
+    },
+    "Rubinstein.Lecture04.AlgebraicLinearOrdering": {
+      "original": "4fbce0980d13861d1a6731cf931ac2b3f67e0c1dffe2313206155ded490a5d04",
+      "path": "book/lean/Rubinstein/Lecture04/AlgebraicLinearOrdering.lean",
+      "slice": "4fbce0980d13861d1a6731cf931ac2b3f67e0c1dffe2313206155ded490a5d04"
+    },
+    "Rubinstein.Lecture04.Continuity": {
+      "original": "e88bdf3914dd61dcd3cfb590ef932356d4c9a684822f399f6b3e430cd169735f",
+      "path": "book/lean/Rubinstein/Lecture04/Continuity.lean",
+      "slice": "e88bdf3914dd61dcd3cfb590ef932356d4c9a684822f399f6b3e430cd169735f"
+    },
+    "Rubinstein.Lecture04.Convexity": {
+      "original": "51f9ce9de2fec0061bcf2f1839b93f7cf2da76ffd2a589bf5e0154f88aa3bab9",
+      "path": "book/lean/Rubinstein/Lecture04/Convexity.lean",
+      "slice": "51f9ce9de2fec0061bcf2f1839b93f7cf2da76ffd2a589bf5e0154f88aa3bab9"
+    },
+    "Rubinstein.Lecture04.Differentiability": {
+      "original": "29b5b9fe86134911b0e2aff048be2c74c11fc26c3ffaf71dd798e9e701e3e8a9",
+      "path": "book/lean/Rubinstein/Lecture04/Differentiability.lean",
+      "slice": "e0e5eb1096ce31fd21dd252ed14fee656f2ec180eea21e2d9ddda2b402b8cc7a"
+    },
+    "Rubinstein.Lecture04.Monotonicity": {
+      "original": "34ccb636e668d32cbac21bce4588d4a7e777290a6d80a3129bebc32204295bfc",
+      "path": "book/lean/Rubinstein/Lecture04/Monotonicity.lean",
+      "slice": "34ccb636e668d32cbac21bce4588d4a7e777290a6d80a3129bebc32204295bfc"
+    }
+  },
+  "upstream": "0747db1a64949b3b1d744fa76eb46898fca7d518"
+}
